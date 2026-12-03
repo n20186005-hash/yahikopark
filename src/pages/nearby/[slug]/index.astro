@@ -82,4 +82,11 @@ const schema = {
     <p class="mt-10 text-xs leading-7 text-ink/55">参考：<a href={spot.official} target="_blank" rel="noopener noreferrer" class="underline">公式・運営情報</a> ／ <a href={spot.sourcePhoto} target="_blank" rel="noopener noreferrer" class="underline">実景写真の掲載元</a>。営業時間・運行・通行条件は変更されるため、当日の案内を確認してください。</p>
     <a href="/nearby/" class="mt-7 inline-block text-sm font-bold text-moss underline underline-offset-4">← 周辺スポット一覧へ戻る</a>
   </div></section>
+  {spot.slug === 'yahiko-shrine' && (
+    <nav aria-label="彌彦神社の建築ガイド" class="bg-paper pb-14 sm:pb-20" data-companion-backlink="yahiko-shrine">
+      <div class="container-shell max-w-5xl">
+        <a href="/nearby/yahiko-shrine/haiden-honden/" class="text-sm font-bold text-moss underline underline-offset-4">拝殿と本殿の違い・唐破風の見方 →</a>
+      </div>
+    </nav>
+  )}
 </BaseLayout>
